@@ -24,6 +24,7 @@ jobs:
 
       - name: Run JMeter test
         run: |
+	  rm -rf results
           mkdir -p results
           jmeter -n -t tests/Demo_002.jmx -l results/results.jtl -e -o results/report -Jthreads=3 -Jduration=30
 
